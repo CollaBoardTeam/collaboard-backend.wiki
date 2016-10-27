@@ -23,4 +23,3 @@
  * [As a whiteboard user, I want to configure whiteboard post its so I can format the content](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-user,-I-want-to-configure-whiteboard-post-its-so-I-can-format-the-content)
  * [As a whiteboard user, I want to export whiteboard to several types so I can use them later]
 (https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-user,-I-want-to-export-whiteboard-to-several-types-so-I-can-use-them-later)
- * [As a whiteboard owner, I want to remove unwanted users so I can remove it from the list of participants](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-owner,-I-want-to-remove-unwanted-users-so-I-can-remove-it-from-the-list-of-participants)
