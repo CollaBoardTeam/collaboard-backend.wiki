@@ -1,0 +1,14 @@
+* Acceptance Functional Criteria
+ * User is able to create post-its
+ * User is able to set a post-it name
+ * User is able to set a post-it description
+ * User is able to create post-its only if he owns or participates on whiteboards.
+
+* Link: https://www.pivotaltracker.com/story/show/132706471
+
+* UI Mockup
+ * Whiteboard page: 
+
+![](https://github.com/jlgomes77/collaboard_Mockups/blob/master/Whiteboard%20Page.png)
+
+ * Create post-it: 
