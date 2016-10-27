@@ -17,7 +17,7 @@
  * [As a logged in user, I want to logout so I can end my session
 ](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-logged-in-user,-I-want-to-logout-so-I-can-end-my-session)
  * [As a whiteboard owner, I want to change whiteboard state so I can lock changes](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-owner,-I-want-to-change-whiteboard-state-so-I-can-lock-changes)
- * [As a whiteboard owner, I want to change whiteboard state so I can lock changes](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-owner,-I-want-to-remove-unwanted-users-so-I-can-remove-it-from-the-list-of-participants)
+ * [As a whiteboard owner, I want to remove unwanted users so I can remove it from the list of participants](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-owner,-I-want-to-remove-unwanted-users-so-I-can-remove-it-from-the-list-of-participants)
  * [As a whiteboard user, I want to change the post its colors so I can distinguish them](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-user,-I-want-to-change-the-post-its-colors-so-I-can-distinguish-them)
  * [As a user, I want to accept or refuse whiteboard invites so I can decide whether or not to participate](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-user,-I-want-to-accept-or-refuse-whiteboard-invites-so-I-can-decide-whether-or-not-to-participate)
  * [As a whiteboard owner, I want to invite other users to join my whiteboard so I can share it](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-user,-I-want-to-accept-or-refuse-whiteboard-invites-so-I-can-decide-whether-or-not-to-participate)
