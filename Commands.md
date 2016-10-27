@@ -1,4 +1,4 @@
-## Development features
+## Development commands
 
 #### 1. Run lint
 ```
