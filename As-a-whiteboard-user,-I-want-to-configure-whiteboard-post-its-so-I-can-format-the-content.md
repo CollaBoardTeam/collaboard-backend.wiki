@@ -8,6 +8,7 @@
  * Home Page:
 
  ![Home Page](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Home%20Page.png)
-
  * Post-it Layout Dialog:
+
+ ![Whiteboard Create](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Create%20Whiteboard%20Dialog.png) 
 
