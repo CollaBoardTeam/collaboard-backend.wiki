@@ -1,5 +1,6 @@
 * Acceptance Functional Criteria
- * 
+ * As a whiteboard owner, I should be able to select a whiteboard in order to change its name
+ * The changed name should be displayed to all users 
 
 * Story link: https://www.pivotaltracker.com/story/show/132787943
 
