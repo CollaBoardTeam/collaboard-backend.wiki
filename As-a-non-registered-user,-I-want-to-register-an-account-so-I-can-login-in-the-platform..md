@@ -1,4 +1,5 @@
-TBD
+* Acceptance Functional Criteria
+ * User is able to register an account if its not registered
 
 * Story Link: https://www.pivotaltracker.com/story/show/132705499
 
