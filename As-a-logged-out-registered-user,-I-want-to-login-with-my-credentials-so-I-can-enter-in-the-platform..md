@@ -8,4 +8,4 @@
 * UI Mockup:
  * Login Page:
 
- ![](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Login%20Page.png)
+ ![Login Page](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Login%20Page.png)
