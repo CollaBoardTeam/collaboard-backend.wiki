@@ -8,12 +8,10 @@
 * UI Mockup:
  * Whiteboard page:
 
- (Whiteboard Page)[https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20Page.png]
-
+ ![Whiteboard Page](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20Page.png)
  * Config groups dialog:
 
- (Groups Dialog)[https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20Config%20Groups%20Dialog.png]
-
+ ![Groups Dialog](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20Config%20Groups%20Dialog.png)
  * Result (Example):
 
- (Example)[https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20with%20Groups%20Page.png]
+ ![Whiteboard with Groups](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20with%20Groups%20Page.png)
