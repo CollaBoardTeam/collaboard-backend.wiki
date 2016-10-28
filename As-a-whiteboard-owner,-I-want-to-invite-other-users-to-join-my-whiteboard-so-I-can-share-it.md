@@ -1,4 +1,5 @@
-TBD
+* Acceptance Functional Criteria
+ *
 
 * Story Link: https://www.pivotaltracker.com/story/show/132706835
 
