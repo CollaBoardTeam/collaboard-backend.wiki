@@ -25,7 +25,6 @@
  * [As a whiteboard user, I want to configure whiteboard post its so I can format the content](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-user,-I-want-to-configure-whiteboard-post-its-so-I-can-format-the-content)
  * [As a whiteboard user, I want to export whiteboard to several types so I can use them later]
 (https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-user,-I-want-to-export-whiteboard-to-several-types-so-I-can-use-them-later)
- * [As a whiteboard user, I want to create post it in a specific whiteboard so I can share my ideas](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-user,-I-want-to-create-post-it-in-a-specific-whiteboard-so-I-can-share-my-ideas)
  * [As a whiteboard user, I want to delete post it so I can remove it from a whiteboard](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-user,-I-want-to-delete-post-it-so-I-can-remove-it-from-a-whiteboard)
  * [As a whiteboard user, I want to edit post it so I can update content](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-user,-I-want-to-edit-post-it-so-I-can-update-content)
  * [As a whiteboard user, I want to set a post it to a group so I can separate contexts](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-user,-I-want-to-set-a-post-it-to-a-group-so-I-can-separate-contexts)
