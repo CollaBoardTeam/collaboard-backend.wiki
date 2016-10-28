@@ -9,5 +9,6 @@
  * Whiteboard Page:
 
  ![Whiteboard Page](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20Page.png)
-
  * Change Color Dialog:
+
+ ![Color Picker](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20Edit%20Sticky%20Note.png)
