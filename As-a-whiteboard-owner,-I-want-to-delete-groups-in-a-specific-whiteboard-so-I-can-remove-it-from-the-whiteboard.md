@@ -12,4 +12,4 @@
  ![Whiteboard Page](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20Page.png)
  * Whiteboard config groups dialog:
 
- ![Whiteboard with groups](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20with%20Groups%20Page.png)
+ ![Config Group](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20Config%20Groups%20Dialog.png)
