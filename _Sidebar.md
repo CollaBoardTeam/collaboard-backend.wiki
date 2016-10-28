@@ -25,4 +25,4 @@
  * [As a whiteboard user, I want to configure whiteboard post its so I can format the content](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-user,-I-want-to-configure-whiteboard-post-its-so-I-can-format-the-content)
  * [As a whiteboard user, I want to export whiteboard to several types so I can use them later]
 (https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-user,-I-want-to-export-whiteboard-to-several-types-so-I-can-use-them-later)
- * [As a whiteboard owner, I want to invite other users to join my whiteboard so I can share it (https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-owner,-I-want-to-invite-other-users-to-join-my-whiteboard-so-I-can-share-it)
+ * [As a whiteboard owner, I want to invite other users to join my whiteboard so I can share it](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-owner,-I-want-to-invite-other-users-to-join-my-whiteboard-so-I-can-share-it)
