@@ -13,3 +13,4 @@
 
  * Edit sticky note Dialog:
  
+ ![Edit Sticky Note](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20Edit%20Sticky%20Note.png)
