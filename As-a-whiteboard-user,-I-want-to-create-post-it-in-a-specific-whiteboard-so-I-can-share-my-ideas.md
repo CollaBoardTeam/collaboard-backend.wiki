@@ -9,6 +9,5 @@
 * UI Mockup
  * Whiteboard page: 
 
-![](https://github.com/jlgomes77/collaboard_Mockups/blob/master/Whiteboard%20Page.png)
-
+ ![](https://github.com/jlgomes77/collaboard_Mockups/blob/master/Whiteboard%20Page.png)
  * Create post-it: 
