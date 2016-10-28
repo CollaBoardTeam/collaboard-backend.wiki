@@ -1,4 +1,7 @@
-TBD
+* Acceptance Functional Criteria
+ * A whiteboard user should be able to select a post-it to change the color
+ * A whiteboard user should choose a color and apply.
+ * All users should see the change of color
 
 * Story link: https://www.pivotaltracker.com/story/show/132708051
 
