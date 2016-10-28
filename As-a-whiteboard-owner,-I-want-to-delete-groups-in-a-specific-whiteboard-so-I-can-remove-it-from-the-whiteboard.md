@@ -9,8 +9,7 @@
 * UI Mockup:
  * Whiteboard page:
 
- [[https://github.com/jlgomes77/collaboard_Mockups/blob/master/Whiteboard%20Page.png]]
-
+ ![Whiteboard Page](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20Page.png)
  * Whiteboard config groups dialog:
 
- [[https://github.com/jlgomes77/collaboard_Mockups/blob/master/Whiteboard%20Config%20Groups%20Dialog.png]]
+ ![Whiteboard with groups](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20with%20Groups%20Page.png)
