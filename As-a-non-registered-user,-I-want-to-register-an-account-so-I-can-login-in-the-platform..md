@@ -4,4 +4,6 @@ TBD
 
 * UI Mockup:
 
- * Registration Page: ![Registration Page](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Registration%20Page.png)
+ * Registration Page: 
+
+![Registration Page](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Registration%20Page.png)
