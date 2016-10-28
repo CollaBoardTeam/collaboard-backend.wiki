@@ -9,5 +9,6 @@
  * Home Page:
 
  ![Home Page](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Home%20Page.png)
-
  * Invites Dialog:
+
+ ![Invites](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Pending%20Invitations%20Dialog.png)
