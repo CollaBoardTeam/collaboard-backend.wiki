@@ -9,7 +9,7 @@
 * UI Mockup:
  * Whiteboard page:
 
-![Whiteboard Page](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20Page.png)
- * Change Name  Dialog:
+ ![Whiteboard Page](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20Page.png)
+ * Change Name Dialog:
 
  ![Change Name](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20Config%20Whiteboard.png)
