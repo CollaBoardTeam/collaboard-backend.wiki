@@ -1,4 +1,7 @@
-TBD
+* Acceptance Functional Criteria
+ * User is able to login with is credentials
+ * After successful login, user should enter the platform
+
 
 * Story Link: https://www.pivotaltracker.com/story/show/132705749
 
