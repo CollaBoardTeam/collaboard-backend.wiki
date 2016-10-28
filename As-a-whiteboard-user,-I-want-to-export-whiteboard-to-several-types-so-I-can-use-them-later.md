@@ -1,5 +1,7 @@
 * Acceptance Functional Criteria
- *
+ * As a whiteboard user, I want to select a whiteboard to export.
+ * As a whiteboard user, I want to select the type to export
+ *  As a whiteboard user, I want to select the name and path of the file 
 
 * Story Link: https://www.pivotaltracker.com/story/show/132787615
 
