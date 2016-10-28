@@ -8,4 +8,4 @@
 * UI Mockup:
  * Home page
 
-![](https://github.com/jlgomes77/collaboard_Mockups/blob/master/Home%20Page.png)
+ ![Home Page](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Home%20Page.png)
