@@ -9,4 +9,7 @@
 * UI Mockup:
  * Whiteboard page: 
 
-![](https://github.com/jlgomes77/collaboard_Mockups/blob/master/Whiteboard%20Page.png)
+ ![Whiteboard Page](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20Page.png)
+ * Delete Sticky Note Dialog:
+ 
+ ![Delete Sticky Note](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20Delete%20Sticky%20Note.png)
