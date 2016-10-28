@@ -8,4 +8,4 @@
 * UI Mockup:
  * Whiteboard with groups:
 
- [[https://github.com/jlgomes77/collaboard_Mockups/blob/master/Whiteboard%20with%20Groups%20Page.png]]
+ ![Whiteboard with groups](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20with%20Groups%20Page.png)
