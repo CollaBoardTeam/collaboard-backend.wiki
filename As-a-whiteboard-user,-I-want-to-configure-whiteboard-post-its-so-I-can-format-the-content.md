@@ -1,5 +1,6 @@
 * Acceptance Functional Criteria
- *
+ * As a whiteboard user, I should be able to access the configuration of post-its
+ * As a whiteboard user, I should be able to format the contents of post-its
 
 * Story Link: https://www.pivotaltracker.com/story/show/132787751
 
