@@ -1,4 +1,7 @@
-TBD
+* Acceptance Functional Criteria
+ * User is able to logout from a logged in session
+ * Before logout, a confirmation message should be confirmed. 
+ * After logout, login screen should be presented.
 
 * Story Link: https://www.pivotaltracker.com/story/show/132705841
 
