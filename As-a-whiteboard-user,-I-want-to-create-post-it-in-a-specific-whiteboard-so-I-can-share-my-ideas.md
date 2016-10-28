@@ -9,5 +9,7 @@
 * UI Mockup
  * Whiteboard page: 
 
- ![](https://github.com/jlgomes77/collaboard_Mockups/blob/master/Whiteboard%20Page.png)
+ ![Whiteboard Page](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20Config%20Groups%20Dialog.png)
  * Create post-it: 
+
+ ![Add Sticky Note](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20Add%20Sticky%20Note.png)
