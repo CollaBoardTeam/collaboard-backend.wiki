@@ -6,5 +6,7 @@
 * Story Link: https://www.pivotaltracker.com/story/show/132705841
 
 * UI Mockup
- * End out session:
+ * End out session (Home Page):
+
+ ![Logout](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Home%20Page.png)
 
