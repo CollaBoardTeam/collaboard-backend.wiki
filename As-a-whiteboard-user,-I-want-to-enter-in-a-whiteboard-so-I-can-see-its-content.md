@@ -6,10 +6,10 @@
 * Link: https://www.pivotaltracker.com/story/show/132706687
 
 * UI Mockup
- * Home page
+ * Home page:
 
-![Home page](https://github.com/jlgomes77/collaboard_Mockups/blob/master/Home%20Page.png)
+![Home page](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Home%20Page.png)
 
- * Whiteboard page
+ * Whiteboard page:
 
-![](https://github.com/jlgomes77/collaboard_Mockups/blob/master/Whiteboard%20Page.png)
+![Whiteboard Page](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20Page.png)
