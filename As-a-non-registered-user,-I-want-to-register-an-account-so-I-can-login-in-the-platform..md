@@ -7,4 +7,4 @@
 
  * Registration Page: 
 
-![Registration Page](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Registration%20Page.png)
+ ![Registration Page](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Registration%20Page.png)
