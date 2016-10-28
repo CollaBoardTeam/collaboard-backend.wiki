@@ -5,8 +5,8 @@ TBD
 * UI Mockup:
  * Whiteboard Page:
 
-![Whiteboard Page](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20Page.png)
+ ![Whiteboard Page](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20Page.png)
 
  * Members Dialog:
 
-![Dialog Members](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20Config%20Members%20Dialog.png)
+ ![Dialog Members](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20Config%20Members%20Dialog.png)
