@@ -6,13 +6,6 @@
 * Link: https://www.pivotaltracker.com/story/show/132706135
 
 * UI Mockup
- * Registration Page:
-
- [[https://github.com/jlgomes77/collaboard_Mockups/blob/master/Registration%20Page.png]]
-
- * Login page:
-
- [[https://github.com/jlgomes77/collaboard_Mockups/blob/master/Login%20Page.png]]
 
  * Home Page:
 
