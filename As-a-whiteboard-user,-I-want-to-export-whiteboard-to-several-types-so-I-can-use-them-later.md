@@ -9,5 +9,6 @@
  * Whiteboard Page: 
 
  ![Whiteboard Page](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20Page.png)
-
- * Export Dialog: 
+ * Export Dialog:
+ 
+ ![Export](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Whiteboard%20Export.png)
