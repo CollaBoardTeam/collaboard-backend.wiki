@@ -6,5 +6,5 @@ TBD
  * Home Page:
 
 ![Home Page](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Home%20Page.png)
- * Lock Changes Dialog:
+  * Lock Changes Dialog:
 
