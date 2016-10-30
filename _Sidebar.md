@@ -29,3 +29,7 @@
  * [As a whiteboard owner, I want to edit whiteboard so I can change its name] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-owner,-I-want-to-edit-whiteboard-so-I-can-change-its-name)
 * [Diagrams] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Diagrams)
  * [Database] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Database-Diagram)
+ * [Sequence] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Sequence-Diagram)
+ * [Deployment] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Deployment-Diagram)
+ * [Package] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Package-Diagram)
+ * [Component] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Component-Diagram)
