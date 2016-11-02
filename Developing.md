@@ -1,4 +1,27 @@
 # Start developing
+#### Project Structure
+```
+collaboard/
+├── node_modules -> Contains all modules
+├── coverage -> Contains code coverage reports
+├── test -> Contains unit tests
+├── src -> Contains source code
+    ├── app 
+        ├── html -> Contains html pages for test purposes
+            └── index.html
+        └── routes -> Contains API endpoints
+            └── index.js
+    ├── database -> Contains database configuration
+        └── config.js
+    ├── server.js -> Contains server configuration/implementation
+    └── socket.js -> Contains socket configuration/implementation
+├── .gitignore
+├── .jshintignore
+├── .jshintrc
+├── .isntabul.yml
+├── README.md
+└── package.json
+```
 
 #### 1. Branch off from develop.
 ```
