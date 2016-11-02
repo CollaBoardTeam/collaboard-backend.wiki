@@ -1,5 +1,5 @@
 ## mySql<br />
-mySQL password : feup<br />
+mySQL password : ask directly via slack<br />
 
 ## Database<br />
 **database name:** collaboard<br />
