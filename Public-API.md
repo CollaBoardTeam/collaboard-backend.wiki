@@ -5,7 +5,7 @@ Method type:
 Parameters:
 * userID
 Return message (error):
-`{`
-	`"error": true,`
-	`"message": "error message"`
-`}`
+> {
+> 	"error": true,
+> 	"message": "error message"
+> }
