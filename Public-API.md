@@ -7,6 +7,9 @@ Parameters:
 Return message (error):
 
 {
+
  	"error": true,
+
  	"message": "error message"
+
 }
