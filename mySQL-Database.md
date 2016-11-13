@@ -1,5 +1,5 @@
 ## mySql<br />
-mySQL password : ask directly via slack<br />
+mySQL configuration : ask directly via slack<br />
 
 ## tables<br />
 ![table](https://github.com/scoobie/My_images/blob/master/mySQL_DB.jpg)
