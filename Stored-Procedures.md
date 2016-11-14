@@ -48,3 +48,74 @@ INSERT INTO stickynote VALUES(null,0,CURDATE(),inputIdGroup,inputIdUser,varColor
 end$$
 
 DELIMITER ;
+
+#Delete ST
+DROP procedure IF EXISTS `deleteStickyNote`;
+
+DELIMITER $$
+USE `collaboard`$$
+create procedure deleteStickyNote(in inputIdSticky int)
+begin
+delete from stickynoteline where stickynoteline.idStickyNoteFK=inputIdSticky;
+delete from stickynote where stickynote.idSticky=inputIdSticky;
+end$$
+
+DELIMITER ;
+
+#Edit ST
+
+DROP procedure IF EXISTS `editStickyNote`;
+
+DELIMITER $$
+USE `collaboard`$$
+create procedure editStickyNote(in inputIdSticky int,in inputLineContent varchar(255), in inputIdLine int)
+begin
+
+
+UPDATE stickynoteline
+SET lineContent=inputLineContent
+WHERE (idLineFK,idStickyNoteFK)=(inputIdLine,inputIdSticky);
+
+end$$
+
+DELIMITER ;
+
+#WB Content
+
+DROP procedure IF EXISTS `whiteBoardContent`;
+
+DELIMITER $$
+USE `collaboard`$$
+create procedure whiteBoardContent(in inputIdWhiteBoard int)
+begin
+
+select idSticky,stickyIndex,stickyDate,indexLine,lineContent
+from whiteBoard join groupo on
+whiteBoard.idWhiteBoard=groupo.idWhiteBoardFK
+join stickyNote on groupo.IdGroup=stickyNote.idGroupFK
+join StickyNoteLine on 
+stickyNoteLine.idStickyNoteFK=stickyNote.idSticky
+join line on line.IdLine=stickyNoteLine.idLineFK
+where idWhiteBoardFK=inputIdWhiteBoard;
+
+end$$
+
+DELIMITER ;
+
+#WB User
+USE `collaboard`;
+DROP procedure IF EXISTS `whiteBoardByUser`;
+
+DELIMITER $$
+USE `collaboard`$$
+create procedure whiteBoardByUser(in inputIdUser int)
+begin
+	select idWhiteBoard,boardName,idLayoutFK,boardDate,description from whiteboard join userwhiteboard on
+    whiteboard.idWhiteBoard=userwhiteboard.idWhiteBoardFK join
+    user on userwhiteboard.idUserFK=user.IdUser join role on
+    userwhiteboard.idRollFK=role.idRole
+    where user.IdUser=inputIdUser;
+    
+end$$
+
+DELIMITER ;
