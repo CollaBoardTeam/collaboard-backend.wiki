@@ -5,7 +5,7 @@
 DROP procedure IF EXISTS createWhiteBoard;
 
 DELIMITER $$
-USE `collaboard`$$
+USE collaboard$$
 create procedure createWhiteBoard(in inputIdLayout int,in inputBoardName varchar(100),in inputIdUser int)
 begin
 declare varLayout, varUser ,varLastId INT;
