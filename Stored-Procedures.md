@@ -1,6 +1,6 @@
 # Create WB
 
-USE `collaboard`;
+`USE `collaboard`;
 DROP procedure IF EXISTS `createWhiteBoard`;
 
 DELIMITER $$
@@ -28,7 +28,7 @@ end if;
     
 end$$
 
-DELIMITER ;
+DELIMITER ;`
 
 # Create ST
 DROP procedure IF EXISTS `createStickyNote`;
