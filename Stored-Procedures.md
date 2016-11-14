@@ -1,5 +1,6 @@
 # Create WB
 
+<blockquote>
 USE collaboard;
 DROP procedure IF EXISTS createWhiteBoard;
 
@@ -29,6 +30,8 @@ end if;
 end$$
 
 DELIMITER ;
+</blockquote>
+
 # Create ST
 DROP procedure IF EXISTS `createStickyNote`;
 
