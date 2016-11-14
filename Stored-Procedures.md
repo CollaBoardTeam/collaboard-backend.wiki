@@ -33,6 +33,7 @@ DELIMITER ;
 </blockquote>
 
 # Create ST
+<blockquote>
 DROP procedure IF EXISTS `createStickyNote`;
 
 DELIMITER $$
@@ -51,8 +52,10 @@ INSERT INTO stickynote VALUES(null,0,CURDATE(),inputIdGroup,inputIdUser,varColor
 end$$
 
 DELIMITER ;
+</blockquote>
 
 #Delete ST
+<blockquote>
 DROP procedure IF EXISTS `deleteStickyNote`;
 
 DELIMITER $$
@@ -64,9 +67,10 @@ delete from stickynote where stickynote.idSticky=inputIdSticky;
 end$$
 
 DELIMITER ;
+</blockquote>
 
 #Edit ST
-
+<blockquote>
 DROP procedure IF EXISTS `editStickyNote`;
 
 DELIMITER $$
@@ -82,9 +86,10 @@ WHERE (idLineFK,idStickyNoteFK)=(inputIdLine,inputIdSticky);
 end$$
 
 DELIMITER ;
+</blockquote>
 
 #WB Content
-
+<blockquote>
 DROP procedure IF EXISTS `whiteBoardContent`;
 
 DELIMITER $$
@@ -104,8 +109,10 @@ where idWhiteBoardFK=inputIdWhiteBoard;
 end$$
 
 DELIMITER ;
+</blockquote>
 
 #WB User
+<blockquote>
 USE `collaboard`;
 DROP procedure IF EXISTS `whiteBoardByUser`;
 
@@ -122,3 +129,4 @@ begin
 end$$
 
 DELIMITER ;
+</blockquote>
