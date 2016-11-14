@@ -1,5 +1,6 @@
 # Create WB
 
+`gdgdgdggdgdg`
 ``USE `collaboard`;
 DROP procedure IF EXISTS `createWhiteBoard`;
 
