@@ -7,9 +7,9 @@ Method type:
 * POST
 
 Parameters (Body):
-* layoutID
+* layoutID (Iteration 1 the value is **1**) 
 * boardName
-* userID
+* userID (Iteration 1 the value is **1**) 
 
 # Create Sticky Note
 
@@ -20,10 +20,10 @@ Method type:
 * POST
 
 Parameters:
-* userID
+* userID (Iteration 1 the value is **1**) 
 * content
 * position 
-* wbGroupID
+* wbGroupID (Iteration 1 the value is **1**) 
 
 # Edit Sticky Note
 
@@ -34,7 +34,7 @@ Method type:
 * PUT
 
 Parameters:
-* snID
+* snID 
 * contentLine
 * lineID 
 * position
