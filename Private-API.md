@@ -6,22 +6,37 @@ Method name:
 Method type:
 * POST
 
-Parameters:
-* layout
+Parameters (Body):
+* layoutID
 * boardName
 * userID
 
-# Edit Sticky Note
+# Create Sticky Note
 
 Method name:
-* public/dit-st
+* public/create-st
 
 Method type:
 * POST
 
 Parameters:
+* userID
+* content
+* position 
+* wbGroupID
+
+# Edit Sticky Note
+
+Method name:
+* public/edit-st
+
+Method type:
+* PUT
+
+Parameters:
 * snID
-* content 
+* contentLine
+* lineID 
 * position
 
 # Delete Sticky Note
@@ -30,7 +45,7 @@ Method name:
 * private/delete-st
 
 Method type:
-* POST
+* DELETE
 
 Parameters:
 * snID
@@ -49,6 +64,6 @@ Parameters:
 ```
 {
  	"error": false,
- 	"message": ...
+ 	"message": "Sticky note deleted"
 }
 ```
