@@ -4,7 +4,7 @@ Method name:
 * public/wbs_by_user
 
 Method type:
-* POST
+* GET
 
 Parameters:
 * userID
@@ -15,7 +15,7 @@ Method name:
 * public/get_wb_content
 
 Method type:
-* POST
+* GET
 
 Parameters:
 * wbID
