@@ -37,7 +37,6 @@ Parameters:
 * snID 
 * contentLine
 * lineID 
-* position
 
 # Delete Sticky Note
 
