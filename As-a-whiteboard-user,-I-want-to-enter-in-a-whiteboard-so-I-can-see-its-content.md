@@ -1,7 +1,7 @@
 * Acceptance Functional Criteria
  * User is able to load a whiteboard
  * User is able to visualise content, if there’s any
- * User is able to enter whiteboard only if he owns or participates on it.
+ * User is able to enter whiteboard only if he owns or participates on it. (Only when account control is set up)
 
 * Link: https://www.pivotaltracker.com/story/show/132706687
 
