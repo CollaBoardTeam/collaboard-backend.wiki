@@ -2,7 +2,7 @@
  * User is able to delete post-its
  * User is able to delete a post-it name
  * User is able to delete a post-it description
- * User is able to delete a post-it only if he owns it
+ * User is able to delete a post-it only if he owns it (Only when account control is set up)
 
 * Link: https://www.pivotaltracker.com/story/show/132706613
 
