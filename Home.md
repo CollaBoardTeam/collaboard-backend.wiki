@@ -2,12 +2,9 @@
 ### FEUP MESW LES 2016/2017
 
 ***
-
 # Hey there! 
 We're students of MESW (Software Engineering Masters) at FEUP (Faculdade de Engenharia da Universidade do Porto). 
-
 We're developing a collaborative whiteboard web app for LES (Software Engineering Lab) discipline.
-
 Feel free to use our app at @link (coming soon!)
 
 ***
@@ -23,7 +20,7 @@ Feel free to use our app at @link (coming soon!)
 
 ### Jenkins Access
  * User: teama
- * PwD: lesteama2016
+ * PWD: lesteama2016
  * http://les16a.fe.up.pt:8080/
 
 ### Staging Server
