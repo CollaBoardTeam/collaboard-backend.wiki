@@ -16,16 +16,17 @@ We're developing a collaborative whiteboard web app for LES (Software Engineerin
 * Nuno Barros – up201607827
 * Rolando Azevedo – up201607831
 
-### Jenkins Access
+## Jenkins Access
+ * http://les16a.fe.up.pt:8080/
  * User: teama
  * PWD: lesteama2016
- * http://les16a.fe.up.pt:8080/
+ 
 
-### Staging Server
+## Staging Server
  * http://les16a.fe.up.pt:80/
  * API: https://github.com/CollaBoardTeam/collaboard-backend/wiki/Data-Access-Layer-API
 
-### Production Server
+## Production Server
  * http://les16a.fe.up.pt:81/
  * API: https://github.com/CollaBoardTeam/collaboard-backend/wiki/Data-Access-Layer-API
 
