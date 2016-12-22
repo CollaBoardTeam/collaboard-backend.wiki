@@ -20,3 +20,20 @@ Feel free to use our app at @link (coming soon!)
 * Marco Rodrigues – up201600481
 * Nuno Barros – up201607827
 * Rolando Azevedo – up201607831
+
+### Jenkins Access
+ * User: teama
+ * PwD: lesteama2016
+ * http://les16a.fe.up.pt:8080/
+
+### Staging Server
+ * http://les16a.fe.up.pt:80/
+ * API: https://github.com/CollaBoardTeam/collaboard-backend/wiki/Data-Access-Layer-API
+
+### Production Server
+ * http://les16a.fe.up.pt:81/
+ * API: https://github.com/CollaBoardTeam/collaboard-backend/wiki/Data-Access-Layer-API
+
+
+
+
