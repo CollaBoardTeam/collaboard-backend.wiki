@@ -1,4 +1,5 @@
 ## User stories main page.
+This page contains the mockups and acceptence test per user story,
 
 |Number | Use Case  | User Story  |    
 |---|----|---|
