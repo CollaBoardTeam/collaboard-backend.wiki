@@ -1,4 +1,4 @@
-![](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/ProductVision.png)
+![](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/Product_Vision.png)
 Also available in PDF: [Product Vision](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/TheProductVisionBoa-rd_TeamA.pdf)
 
 
