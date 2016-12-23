@@ -2,9 +2,9 @@
 
 |Number | Use Case  | User Story  |    
 |---|----|---|
-|   | Create WhiteBoard  | [Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-user,-I-want-to-create-a-whiteboard-so-I-can-place-post-its)  |     
-| Load a whiteboard | [Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-user,-I-want-to-enter-in-a-whiteboard-so-I-can-see-its-content)  |    
-| Create post-its  |[Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-user,-I-want-to-create-post-it-in-a-specific-whiteboard-so-I-can-share-my-ideas)   | 
+|  1 | Create WhiteBoard  | [Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-user,-I-want-to-create-a-whiteboard-so-I-can-place-post-its)  |     
+|  2 | Load a whiteboard | [Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-user,-I-want-to-enter-in-a-whiteboard-so-I-can-see-its-content)  |    
+| 3|Create post-its  |[Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-user,-I-want-to-create-post-it-in-a-specific-whiteboard-so-I-can-share-my-ideas)   | 
 | Edit post-its  | [Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-user,-I-want-to-edit-post-it-so-I-can-update-content)  | 
 | Delete post-its  |[Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-user,-I-want-to-delete-post-it-so-I-can-remove-it-from-a-whiteboard)   | 
 | See a list of his whiteboards  |  [Go To User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-user,-I-want-to-see-a-list-of-my-whiteboards-so-I-can-navigate-through-them) | 
