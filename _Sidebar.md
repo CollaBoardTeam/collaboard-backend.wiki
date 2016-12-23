@@ -12,7 +12,7 @@
  * [Deployment] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Deployment-Diagram)
  * [Package] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Package-Diagram)
  * [Component] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Component-Diagram)
-* [User Stories](https://github.com/CollaBoardTeam/collaboard-backend/wiki/User-Stories)
+<>* [User Stories](https://github.com/CollaBoardTeam/collaboard-backend/wiki/User-Stories)<>
  * [As a user, I want to create a whiteboard so I can place post its](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-user,-I-want-to-create-a-whiteboard-so-I-can-place-post-its)
  * [As a whiteboard user, I want to enter in a whiteboard so I can see its content](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-user,-I-want-to-enter-in-a-whiteboard-so-I-can-see-its-content)
  * [As a whiteboard user, I want to create post-it in a specific whiteboard so I can share my ideas](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-user,-I-want-to-create-post-it-in-a-specific-whiteboard-so-I-can-share-my-ideas)
