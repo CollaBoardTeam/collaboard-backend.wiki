@@ -21,7 +21,7 @@ We're developing a collaborative whiteboard web app for LES (Software Engineerin
  * PWD: lesteama2016
  
 
-## Staging Server
+## Staging Server (For Acceptance Testing)
  * http://les16a.fe.up.pt:80/
  * API: https://github.com/CollaBoardTeam/collaboard-backend/wiki/Data-Access-Layer-API
 
