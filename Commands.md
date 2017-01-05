@@ -20,8 +20,12 @@ $ npm test
 $ npm run test-coverage
 ```
 
+#### 5a. If you want to simply start
+```
+$ npm start
+```
 
-#### 5. Run build (includes lint & test & start)
+#### 5b. Run build (includes lint & test & start)
 ```
 $ npm run build
 ```
