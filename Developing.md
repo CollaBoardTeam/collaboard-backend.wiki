@@ -34,7 +34,7 @@ collaboard/
 5. After cloning the github project, don't forget to configure your SQL configurations into ```database/config.js```
 6. Move on to [commands](https://github.com/CollaBoardTeam/collaboard-backend/wiki/Commands)
 
-
+## Gitflow
 #### 1. Branch off from develop.
 ```
 $ git checkout -b "myBranch" develop -> Create a new branch and branch of from develop
