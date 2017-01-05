@@ -4,7 +4,6 @@
 * [Node Dev Commands](https://github.com/CollaBoardTeam/collaboard-backend/wiki/Commands)
 * [Diagrams] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Diagrams)
  * [Database] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Database-Diagram)
- * [Sequence] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Sequence-Diagram)
  * [Deployment] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Deployment-Diagram)
  * [Package] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Package-Diagram)
  * [Component] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Component-Diagram)
