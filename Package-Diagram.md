@@ -10,3 +10,4 @@
 * RouterSetup - Setup all the routes.
 * RoutesController - Controls routes' logic.
 * Wrapper - Wrap all access to the db via repository.
+* DAL - Data Access Layer.
