@@ -10,7 +10,10 @@ collaboard/
         ├── html -> Contains html pages for test purposes
             └── index.html
         └── routes -> Contains API endpoints
-            └── index.js
+            └── routesController -> endpoints logic
+            └── routerSetup -> endpoints configuration
+            └── routerAuth -> determines whether endpoints needs auth or not
+    ├── authentication -> Contains auth logic
     ├── database -> Contains database configuration
         └── config.js
     ├── server.js -> Contains server configuration/implementation
@@ -22,6 +25,15 @@ collaboard/
 ├── README.md
 └── package.json
 ```
+
+## Setting up environment
+1. Install NodeJS (https://nodejs.org/en/)
+2. Install MySQL (https://www.mysql.com/)
+3. Install your most preferred IDE/Text Editor. We used Visual Studio Code (https://code.visualstudio.com/)
+4. Install your most preferred SQL Editor. We used MySQL Workbench (http://www.mysql.com/products/workbench/)
+5. After cloning the github project, don't forget to configure your SQL configurations into ```database/config.js```
+6. Move on to [commands](https://github.com/CollaBoardTeam/collaboard-backend/wiki/Commands)
+
 
 #### 1. Branch off from develop.
 ```
