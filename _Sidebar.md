@@ -2,7 +2,6 @@
 * [Product Vision](https://github.com/CollaBoardTeam/collaboard-backend/wiki/Product-Vision)
 * [Start Developing](https://github.com/CollaBoardTeam/collaboard-backend/wiki/Developing)
 * [Node Dev Commands](https://github.com/CollaBoardTeam/collaboard-backend/wiki/Commands)
-* [Infrastructure Links](https://github.com/CollaBoardTeam/collaboard-backend/wiki/Links)
 * [Diagrams] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Diagrams)
  * [Database] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Database-Diagram)
  * [Sequence] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Sequence-Diagram)
