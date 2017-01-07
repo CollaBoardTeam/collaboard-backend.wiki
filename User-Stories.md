@@ -15,7 +15,7 @@ This page contains the mockups and acceptence test per user story,
 | 10|Edit groups |  [Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-owner,-I-want-to-edit-groups-in-a-specific-whiteboard-so-I-can-change-their-name) | 
 | 11|Set a post-it  |[Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-user,-I-want-to-set-a-post-it-to-a-group-so-I-can-separate-contexts)   |    
 | 12|Register an account |[Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-non-registered-user,-I-want-to-register-an-account-so-I-can-login-in-the-platform.)   |
-| 13|Login with is credentials  | [Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-logged-out-registered-user,-I-want-to-login-with-my-credentials-so-I-can-enter-in-the-platform.)  |
+| 13|Login with his credentials  | [Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-logged-out-registered-user,-I-want-to-login-with-my-credentials-so-I-can-enter-in-the-platform.)  |
 | 14|Logout from session  |[Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-logged-in-user,-I-want-to-logout-so-I-can-end-my-session)   |
 |  15|Lock changes | [Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-owner,-I-want-to-change-whiteboard-state-so-I-can-lock-changes)  |
 | 16|Remove unwanted users  | [Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-owner,-I-want-to-remove-unwanted-users-so-I-can-remove-it-from-the-list-of-participants)  |
