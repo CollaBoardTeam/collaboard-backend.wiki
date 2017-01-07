@@ -1,5 +1,5 @@
 * Acceptance Functional Criteria
- * User is able to login with is credentials
+ * User is able to login with his credentials
  * After successful login, user should enter the platform
 
 
