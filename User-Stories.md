@@ -19,9 +19,9 @@ This page contains the mockups and acceptence test per user story,
 | 14|Logout from session  |[Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-logged-in-user,-I-want-to-logout-so-I-can-end-my-session)   |
 |  15|Lock changes | [Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-owner,-I-want-to-change-whiteboard-state-so-I-can-lock-changes)  |
 | 16|Remove unwanted users  | [Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-owner,-I-want-to-remove-unwanted-users-so-I-can-remove-it-from-the-list-of-participants)  |
-| 17|Change the post its colors  |  [Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-user,-I-want-to-change-the-post-its-colors-so-I-can-distinguish-them) |
+| 17|Change the post-its colors  |  [Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-user,-I-want-to-change-the-post-its-colors-so-I-can-distinguish-them) |
 | 18|Accept or refuse invites  | [Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-user,-I-want-to-accept-or-refuse-whiteboard-invites-so-I-can-decide-whether-or-not-to-participate)  |
-| 19|Configure post its content   | [Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-user,-I-want-to-configure-whiteboard-post-its-so-I-can-format-the-content)  |
+| 19|Configure post-its content   | [Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-user,-I-want-to-configure-whiteboard-post-its-so-I-can-format-the-content)  |
 | 20|Export whiteboard  | [Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-user,-I-want-to-export-whiteboard-to-several-types-so-I-can-use-them-later)  |
 | 21|Invite other users | [Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-owner,-I-want-to-invite-other-users-to-join-my-whiteboard-so-I-can-share-it)  |
 | 22|Change whiteboard name  |  [Go to User Story](https://github.com/CollaBoardTeam/collaboard-backend/wiki/As-a-whiteboard-owner,-I-want-to-edit-whiteboard-so-I-can-change-its-name) |
