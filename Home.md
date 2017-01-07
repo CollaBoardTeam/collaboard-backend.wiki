@@ -3,7 +3,7 @@
 ***
 ## Hey there! 
 We're students of MESW (Master in Software Engineering) at FEUP (Faculdade de Engenharia da Universidade do Porto). 
-We're developing a collaborative whiteboard web app for LES (Software Engineering Lab) discipline named Collaboard.
+We're developing a collaborative whiteboard web app for LES (Software Engineering Laboratory) discipline named Collaboard.
 ***
 
 ## ATeam - FEUP MESW LES 2016/2017
