@@ -2,7 +2,7 @@
 ![](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/collaboard-logo.png)
 ***
 ## Hey there! 
-We're students of MESW (Software Engineering Masters) at FEUP (Faculdade de Engenharia da Universidade do Porto). 
+We're students of MESW (Master in Software Engineering) at FEUP (Faculdade de Engenharia da Universidade do Porto). 
 We're developing a collaborative whiteboard web app for LES (Software Engineering Lab) discipline named Collaboard.
 ***
 
