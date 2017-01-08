@@ -1,7 +1,7 @@
 All the procedures used on the collabord project are desbribed here bellow:
 
 ## GET PROCEDURES
-* #### get
+* <b> get
 
 
 ## SET PROCEDURES
