@@ -15,6 +15,7 @@ This procedure creates new content groups for a white board with specific names-
 This procedure get all the groups, sticky notes and information of sticky notes that exists for a specific whiteboard.
 * <b>whiteBoatdByUser(idUser)</b> <br/>
 This procedure gets all the whiteboards for which a user is an active member or the owner.
+
 ## UPDATE PROCEDURES
 
 
