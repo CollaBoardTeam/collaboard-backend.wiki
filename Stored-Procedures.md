@@ -11,6 +11,10 @@ This procedure creates new content groups for a white board with specific names.
 This procedure creates a new layout name and sets the whiteboard to use this layout.
 * <b>inviteUsers(idOwner,userEmail,idWhiteBoard)</b> <br/>
 This procedure allows the owner of a whiteboard to invite users to be part of this whiteboard.
+* <b>registerUser(userName,userEmail,password)</b> <br/>
+This procedure allows to resgister a new user .
+
+
 
 
 
@@ -28,6 +32,11 @@ This procedure returns all the existing sticky note layouts.
 This procedure checks if there are pending invitations for a specific user.
 * <b>getUserWB(IdWhiteBoard)</b> <br/>
 This procedure returns all the users that are members of a whiteboard.
+* <b>getLayoutbyId(idlayout)</b> <br/>
+This procedure retruns the name of the layout.
+* <b>authenticateUser(userEmail,password)</b> <br/>
+This procedure allows the user to make the login and to access the application.
+
 
 ## UPDATE PROCEDURES
 * <b>editStickyNote(idSticky,lineContent,idLine)</b> <br/>
@@ -49,13 +58,6 @@ This procedure allows a user to accept a pending invitation. After this action t
 * <b>deleteInvitation(idInvitation)</b> <br/>
 This procedure allows a user to refuse a pending invitation. After this action the invitation will be removed from the database.
  
-
-
-
-
-
-
-
 
 ## DELETE PROCEDURES
 * <b>deleteSickyNote(idStickyNote)</b> <br/>
