@@ -7,8 +7,8 @@ This procedure creates a new white board and links it to the user that has creat
 This procedure creates a new sticky note and fixes the position of the sticky note on the group but also the color and the content of each line of the sticky note.
 * <b>createGoupWB(idWhiteBoard,groupName)</b> <br/>
 This procedure creates new content groups for a white board with specific names.
-* <b>addStickyNoteToGroup(idStickyNote,inGroup)</b> <br/>
-This procedure moves a sticky note to a specific whiteboard group.
+* <b>createLayoutWB(LayoutName,idWhiteBoard)</b> <br/>
+This procedure creates a new layout name and sets the whiteboard to use this layout.
 
 
 
@@ -19,6 +19,8 @@ This procedure get all the groups, sticky notes and information of sticky notes 
 This procedure gets all the whiteboards for which a user is an active member or the owner.
 * <b>getColors()</b> <br/>
 This procedure gets all the colors available for the sticky notes.
+* <b>getLayouts()</b> <br/>
+This procedure returns all the existing sticky note layouts.
 
 
 ## UPDATE PROCEDURES
@@ -30,6 +32,15 @@ This procedure allows the owner to lock or unlock the changes on a whiteboard.
 This procedure allows the user to modify the name of a whiteboard group.
 * <b>changeWhiteBoardName(idWhiteBoard,BoardName)</b> <br/>
 This procedure allows the user to modify the name of the whiteboard.
+* <b>addLineToSticky(idSticky, lineContent,lineIndex)</b> <br/>
+This procedure allows to user to change the content of each line of a sticky note.
+* <b>setLayoutWB(idLayout,idWhiteBoard)</b> <br/>
+This procedure sets the whiteboard with a specific sticky note layout.
+* <b>addStickyNoteToGroup(idStickyNote,inGroup)</b> <br/>
+This procedure moves a sticky note to a specific whiteboard group.
+ 
+
+
 
 
 
@@ -41,6 +52,9 @@ This procedure allows the user to modify the name of the whiteboard.
 This procedure allow the user to remove a sticky note from a whiteboard
 * <b>deleteWhiteBoard(idWhiteBoard,idUser)</b> <br/>
 This procedure deletes the whiteboard if the user that makes the request is the owner of the whiteboard.
+* <b>deleteGroup(idGroup)</b> <br/>
+This procedure deletes a group from the whiteboard if there is at least two groups.
+
 
 
 
