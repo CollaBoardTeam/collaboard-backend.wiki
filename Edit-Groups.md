@@ -7,6 +7,6 @@
 3.Also you can eliminate it if you select the ![](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/User_Guide_delete.png) button;
 
 
-4.Then Appear a new Window where you can save changes pressing the "Edit" Button
+4.Then Appear a new Window where you can save changes pressing the "Edit" Button;
 
-![](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/User_Guide_EditGroup.png);
+![](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/User_Guide_EditGroup.png)
