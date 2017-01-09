@@ -3,7 +3,7 @@
   * [Registration]()
 
 **The Collaboard Interface**
-  * [Navigatting the Collaboard](https://github.com/CollaBoardTeam/collaboard-backend/wiki/Commands)
+  * [Navigatting the Collaboard](https://github.com/CollaBoardTeam/collaboard-backend/wiki/Navigatting-the-Collaboard)
   * [Diagrams] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Diagrams)
  * [Database] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Database-Diagram)
  * [Deployment] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Deployment-Diagram)
