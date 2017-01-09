@@ -9,4 +9,4 @@
 
 2.Then you need to insert user email;
 
-3.To finish the process you need to click another time in the "Add Member" Button
+3.To finish the process you need to click another time in the "Add Member" Button;
