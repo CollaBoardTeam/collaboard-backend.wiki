@@ -1,4 +1,4 @@
-"View Members" interface :
+"View Users" interface :
 
 
 1.In Order to see the members of the respective whiteboard , you need to press the ![](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/User_Guide_tool.png) button; 
