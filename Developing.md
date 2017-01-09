@@ -70,11 +70,12 @@ collaboard/
 
 ## Setting up environment
 1. Install NodeJS (https://nodejs.org/en/)
-2. Install MySQL (https://www.mysql.com/)
-3. Install your most preferred IDE/Text Editor. We used Visual Studio Code (https://code.visualstudio.com/)
-4. Install your most preferred SQL Editor. We used MySQL Workbench (http://www.mysql.com/products/workbench/)
-5. After cloning the github project, don't forget to configure your SQL configurations into ```database/config.js```
-6. Move on to [commands](https://github.com/CollaBoardTeam/collaboard-backend/wiki/Commands)
+2. Install Angular CLI (https://cli.angular.io/)
+3. Install MySQL (https://www.mysql.com/)
+4. Install your most preferred IDE/Text Editor. We used Visual Studio Code (https://code.visualstudio.com/)
+5. Install your most preferred SQL Editor. We used MySQL Workbench (http://www.mysql.com/products/workbench/)
+6. After cloning the github project, don't forget to configure your SQL configurations into ```database/config.js```
+7. Move on to [commands](https://github.com/CollaBoardTeam/collaboard-backend/wiki/Commands)
 
 ## Gitflow
 #### 1. Branch off from develop.
