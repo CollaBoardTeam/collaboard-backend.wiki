@@ -5,7 +5,7 @@
 **Add Members** interface :
 
 
-1. In Order to invite members to the whiteboard , you need to press the "Add Member" Button;
+1.In Order to invite members to the whiteboard , you need to press the "Add Member" Button;
 
 2.Then you need to insert user email;
 
