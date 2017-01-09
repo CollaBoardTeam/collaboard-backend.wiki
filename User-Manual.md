@@ -10,6 +10,7 @@
   * [Add Members] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Add-Members)
 
 **Sticky Note Interface**
+
  *[Create Sticky Note] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Create-Whiteboard)
 
 
