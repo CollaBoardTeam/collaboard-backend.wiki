@@ -1,4 +1,4 @@
-![](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/14650043-Commanded-sign-safety-sign-pictogram-occupational-safety-sign-Instructions-for-Use-manual-faq-Stock-Vector.jpg)
+![](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/User.jpg)
 
 **Getting Started**
   * [First Time Acess](https://github.com/CollaBoardTeam/collaboard-backend/wiki/First-Time-Acess)
