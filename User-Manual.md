@@ -1,6 +1,7 @@
 **Getting Started**
   * [First Time Acess](https://github.com/CollaBoardTeam/collaboard-backend/wiki/First-Time-Acess)
   * [Registration]()
+
 **The Collaboard Interface**
   * [Navigatting the Collaboard](https://github.com/CollaBoardTeam/collaboard-backend/wiki/Commands)
   * [Diagrams] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Diagrams)
