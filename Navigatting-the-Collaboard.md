@@ -1,7 +1,7 @@
 ![](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/User_Guide_CollaboardView.png)
 
 
-The main areas of the collaboard are:
+The main areas of the Collaboard are:
 
 1. My Whiteboards - Where we will be able to see our whiteboards and theirs settings;
 2. The Button "+" - Where we is compound whit a lot of functionalities like:
