@@ -5,11 +5,12 @@
 **The Collaboard Interface**
   * [Navigatting the Collaboard](https://github.com/CollaBoardTeam/collaboard-backend/wiki/Navigatting-the-Collaboard)
   * [Create Whiteboard] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Create-Whiteboard)
+  * [Sticky Notes Layout] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Add-Groups)
   * [Add Group] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Add-Groups)
-  * [Add Members] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Create-Whiteboard)
+  * [Add Members] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Add-Members)
 
-**Stycky Note Interface**
- *[Add Members] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Create-Whiteboard)
+**Sticky Note Interface**
+ *[Create Sticky Note] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Create-Whiteboard)
 
 
  
