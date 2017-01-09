@@ -1,6 +1,6 @@
 # Start developing
 #### Project Structure
-Collaboard is structured in two projects, one for the back-end and other for the front-end. The communication between these two layers is made through an REST API.
+Collaboard is structured in two projects, one for the back-end and other for the front-end. The communication between these two layers is made through a REST API.
 
 ##### Back-End
 ```
