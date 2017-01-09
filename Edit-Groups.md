@@ -8,4 +8,4 @@
 
 
 4.Then Appear a new Window where you can save changes pressing the "Edit" Button
-![](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/User_Guide_EditGroup.png)
+![](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/User_Guide_EditGroup.png);
