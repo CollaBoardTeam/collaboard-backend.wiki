@@ -1,8 +1,9 @@
 **Getting Started**
-  * [First Time Acess]()
+  * [First Time Acess](https://github.com/CollaBoardTeam/collaboard-backend/wiki/First-Time-Acess)
   * [Registration]()
-* [Node Dev Commands](https://github.com/CollaBoardTeam/collaboard-backend/wiki/Commands)
-* [Diagrams] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Diagrams)
+** The Collaboard Interface**
+  * [Navigatting the Collaboard](https://github.com/CollaBoardTeam/collaboard-backend/wiki/Commands)
+  * [Diagrams] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Diagrams)
  * [Database] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Database-Diagram)
  * [Deployment] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Deployment-Diagram)
  * [Package] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Package-Diagram)
