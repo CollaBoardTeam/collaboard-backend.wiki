@@ -1,5 +1,7 @@
 ## Development commands
 
+### Back-End
+
 #### 1. Run npm install
 ```
 $ npm install
@@ -28,4 +30,31 @@ $ npm start
 #### 5b. Run build (includes lint & test & start)
 ```
 $ npm run build
+```
+
+### Front-End
+
+#### 1. Run npm install
+```
+$ npm install
+```
+
+#### 2. Run unit tests
+```
+$ ng test
+```
+
+#### 3. Run end-to-end tests
+```
+$ ng e2e
+```
+
+#### 4a. If you want to simply start
+```
+$ ng serve
+```
+
+#### 4b. Run build
+```
+$ ng build
 ```
