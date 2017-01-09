@@ -11,7 +11,7 @@
 
 **Sticky Note Interface**
 
- *[Create Sticky Note] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Create-Whiteboard)
+ * [Create Sticky Note] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Create-Whiteboard)
 
 
  
