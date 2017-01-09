@@ -39,22 +39,27 @@ $ npm run build
 $ npm install
 ```
 
-#### 2. Run unit tests
+#### 2. Run lint
+```
+$ ng lint
+```
+
+#### 3. Run unit tests
 ```
 $ ng test
 ```
 
-#### 3. Run end-to-end tests
+#### 4. Run end-to-end tests
 ```
 $ ng e2e
 ```
 
-#### 4a. If you want to simply start
+#### 5a. If you want to simply start
 ```
 $ ng serve
 ```
 
-#### 4b. Run build
+#### 5b. Run build
 ```
 $ ng build
 ```
