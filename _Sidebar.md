@@ -8,3 +8,4 @@
  * [Package] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Package-Diagram)
  * [Component] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Component-Diagram)
 * [User Stories & Mockups](https://github.com/CollaBoardTeam/collaboard-backend/wiki/User-Stories)
+* [User Manual](https://github.com/CollaBoardTeam/collaboard-backend/wiki/User-Manual)
