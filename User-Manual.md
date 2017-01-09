@@ -2,7 +2,7 @@
 
 **Getting Started**
   * [First Time Acess](https://github.com/CollaBoardTeam/collaboard-backend/wiki/First-Time-Acess)
-  * [Registration]()
+  * [Registration](https://github.com/CollaBoardTeam/collaboard-backend/wiki/Registration)
 
 **The Collaboard Interface**
   * [Navigatting the Collaboard](https://github.com/CollaBoardTeam/collaboard-backend/wiki/Navigatting-the-Collaboard)
