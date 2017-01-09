@@ -1,4 +1,4 @@
-## Getting Started
+### Getting Started
   * [First Time Acess]()
   * [Registration]()
 * [Node Dev Commands](https://github.com/CollaBoardTeam/collaboard-backend/wiki/Commands)
