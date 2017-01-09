@@ -36,12 +36,17 @@ collaboard/
 ├── e2e-> Protactor end to end testing
 ├── src -> Contains source code
     ├── app 
-        ├── html -> Contains html pages for test purposes
-            └── index.html
-        └── routes -> Contains API endpoints
-            └── routesController -> endpoints logic
-            └── routerSetup -> endpoints configuration
-            └── routerAuth -> determines whether endpoints needs auth or not
+        ├── app -> Application main component
+        ├── home -> Home component
+        ├── login -> Authentication component
+        ├── register -> Registration component
+        ├── toolbar -> Toolbar component
+        ├── whiteboard -> Whiteboard component
+        ├── api.config.ts -> API endpoints configuration
+        ├── app.module.ts -> Application main module
+        ├── index.ts -> Barrel to rollup exports from several ES2015 modules into a single convenient ES2015 module
+        ├── rxjs-extensions.ts -> RxJS extensions import
+        └── socket.service.ts -> Socket.io client API
     ├── assets-> Contains assets
     ├── environments -> Contains dev/prod environment configuration
     ├── favicon.ico -> Collaboard Icon
