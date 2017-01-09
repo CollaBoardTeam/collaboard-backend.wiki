@@ -29,6 +29,40 @@ collaboard/
 └── package.json
 ```
 
+##### Front-End
+```
+collaboard/
+├── node_modules -> Contains all modules
+├── e2e-> Protactor end to end testing
+├── src -> Contains source code
+    ├── app 
+        ├── html -> Contains html pages for test purposes
+            └── index.html
+        └── routes -> Contains API endpoints
+            └── routesController -> endpoints logic
+            └── routerSetup -> endpoints configuration
+            └── routerAuth -> determines whether endpoints needs auth or not
+    ├── assets-> Contains assets
+    ├── environments -> Contains dev/prod environment configuration
+    ├── favicon.ico -> Collaboard Icon
+    ├── index.html -> Main application html page
+    ├── main.ts-> Application bootstrap
+    ├── polyfills.ts -> Angular 2 dependencies loaded before the app
+    ├── styles.css -> Main css styles
+    ├── test.ts -> Karma test runner
+    ├── tsconfig.json -> Karma configuration
+    └── typings.d.ts -> Global typings
+├── .editorconfig
+├── .gitignore
+├── README.md
+├── angular-cli.json
+├── karma.conf.js
+├── package.json
+├── protractor.conf.js
+├── tsd.json
+└── tslint.json
+```
+
 ## Setting up environment
 1. Install NodeJS (https://nodejs.org/en/)
 2. Install MySQL (https://www.mysql.com/)
