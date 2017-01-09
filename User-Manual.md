@@ -12,6 +12,8 @@
 **Sticky Note Interface**
 
  * [Create Sticky Note] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Create-Whiteboard)
+ * [View Users] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/View-Users)
+
 
 
  
