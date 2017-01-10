@@ -1,3 +1,6 @@
+![](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/User_Guide_Sticky%20note.png)
+
+
 "Define Sticky Note" interface
 
 1. In Order to define the number of lines of the sticky note , you need to press the "Add Parameter" Button;
