@@ -13,4 +13,7 @@
 3.To finish the process you select the colour and then you create the sticky note.
 
 
+Final result should be like this
+
+
 
