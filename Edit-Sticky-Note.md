@@ -7,3 +7,5 @@
 3. And select a different group for the sticky note; 
 
 For example in this image he selected the color green the result is this:
+
+![](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/User_Guide_Create_Sticky_Note_Edit_green.png)
