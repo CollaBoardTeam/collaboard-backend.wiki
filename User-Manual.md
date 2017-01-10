@@ -8,7 +8,7 @@
   * [Navigatting the Collaboard](https://github.com/CollaBoardTeam/collaboard-backend/wiki/Navigatting-the-Collaboard)
   * [Create Whiteboard] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Create-Whiteboard)
   * [Edit Whiteboard] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Edit-Whiteboard)
-  * [Sticky Notes Layout] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Add-Groups)
+  * [Sticky Notes Layout] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Sticky-Note-Layout)
   * [Add Group] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Add-Groups)
   * [Add Members] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Add-Members)
 
