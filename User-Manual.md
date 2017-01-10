@@ -15,6 +15,7 @@
 **Sticky Note Interface**
 
  * [Create Sticky Note] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Create-Sticky-Note)
+ * [Edit Sticky Note] ()
  * [View Users] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/View-Users)
  * [Edit Groups] (https://github.com/CollaBoardTeam/collaboard-backend/wiki/Edit-Groups)
 
