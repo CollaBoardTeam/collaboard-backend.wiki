@@ -1,7 +1,7 @@
 ![](https://github.com/CollaBoardTeam/collaboard_Mockups/blob/master/User.jpg)
 
 **Getting Started**
-  * [First Time Acess](https://github.com/CollaBoardTeam/collaboard-backend/wiki/First-Time-Acess)
+  * [First Time Acess](https://github.com/CollaBoardTeam/collaboard-backend/wiki/First-Time-Access)
   * [Registration](https://github.com/CollaBoardTeam/collaboard-backend/wiki/Registration)
 
 **The Collaboard Interface**
